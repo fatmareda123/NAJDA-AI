@@ -1,0 +1,4 @@
+google-genai==3.6.1
+pydantic==2.14.4
+python-dotenv
+httpx2
